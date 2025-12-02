@@ -1,0 +1,22 @@
+*{
+  text-align: center;
+  padding: 20px;
+}
+body{
+    background-image: url('mountains.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+    
+}
+
+p{
+    background-color: aquamarine;
+}
+.paragraph{
+    background-color: blueviolet;
+    border: 4px solid rgba(147, 42, 23, 0.5);
+}
+#selector{
+    background-color: violet;
+}
